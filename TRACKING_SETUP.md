@@ -1,6 +1,6 @@
 # Resume visit tracking — setup
 
-Every time someone opens `cv.yashgoyal.sbs`, a new row is added to a Google Sheet
+Every time someone opens `cv.yashgoyal.site`, a new row is added to a Google Sheet
 you own. The row number is the running visit count. Each row also logs the
 metadata the browser is allowed to share (see "What you get" below).
 
@@ -58,8 +58,8 @@ Pick a short random string per person and share it as `?v=` — a param that
 reads like an ordinary cache-buster:
 
 ```
-https://cv.yashgoyal.sbs/?v=7f3a
-https://cv.yashgoyal.sbs/?v=k29xq
+https://cv.yashgoyal.site/?v=7f3a
+https://cv.yashgoyal.site/?v=k29xq
 ```
 
 Keep your own note of which code went to whom (a notes app, or a second tab in

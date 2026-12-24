@@ -5,8 +5,8 @@
 **Backend & Infrastructure Engineer.** Distributed systems, real-time control loops, and the observability to prove they work.
 
 <p>
-  <a href="https://portfolio.yashgoyal.sbs"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=22C55E" alt="Portfolio" /></a>
-  <a href="https://cv.yashgoyal.sbs"><img src="https://img.shields.io/badge/Résumé-0D1117?style=for-the-badge&logo=readdotcv&logoColor=22C55E" alt="Résumé" /></a>
+  <a href="https://portfolio.yashgoyal.site"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=22C55E" alt="Portfolio" /></a>
+  <a href="https://cv.yashgoyal.site"><img src="https://img.shields.io/badge/Résumé-0D1117?style=for-the-badge&logo=readdotcv&logoColor=22C55E" alt="Résumé" /></a>
   <a href="https://www.linkedin.com/in/yashgoyal0110"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logoColor=22C55E&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMDEtMi4wNjMtMi4wNjUgMi4wNjQgMi4wNjQgMCAxMTIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjI1IDB6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
   <a href="https://x.com/yashgoyal0110"><img src="https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=22C55E" alt="Twitter" /></a>
   <a href="mailto:yashgoyal.dev@zohomail.in"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=22C55E" alt="Email" /></a>
@@ -47,7 +47,7 @@ I contribute where the infrastructure is: CI/CD, observability, and developer ex
 | **[LitmusChaos](https://github.com/litmuschaos)** | CI quality gates, contributor onboarding and local setup |
 | **[Palisadoes Foundation](https://github.com/PalisadoesFoundation)** | Reusable CI/CD workflows, repo migration, OpenTelemetry observability |
 
-**[Live PR Dashboard](https://portfolio.yashgoyal.sbs)**
+**[Live PR Dashboard](https://portfolio.yashgoyal.site)**
 
 ---
 

@@ -86,7 +86,7 @@ function testEmail() {
     ip: "0.0.0.0", isp: "Test ISP",
     userAgent: "Test browser", referrer: "(direct)",
     language: "en-US", timezone: "Asia/Kolkata",
-    screen: "1920x1080", page: "https://cv.yashgoyal.sbs/?v=7f3a",
+    screen: "1920x1080", page: "https://cv.yashgoyal.site/?v=7f3a",
     tag: "7f3a", tagRemembered: false,
     utmSource: "", utmMedium: "", utmCampaign: ""
   });
@@ -136,7 +136,7 @@ function sendVisitEmail(count, now, d) {
     var html =
       '<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:560px;margin:auto;">' +
         '<h2 style="margin:0 0 4px;color:#111;">' + escapeHtml(who || "Someone") + ' opened your resume</h2>' +
-        '<p style="margin:0 0 16px;color:#888;font-size:13px;">cv.yashgoyal.sbs · visit #' + count + '</p>' +
+        '<p style="margin:0 0 16px;color:#888;font-size:13px;">cv.yashgoyal.site · visit #' + count + '</p>' +
         '<table style="border-collapse:collapse;width:100%;font-size:14px;border:1px solid #eee;border-radius:8px;overflow:hidden;">' +
           trs +
         '</table>' +
